@@ -1,8 +1,3 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
 # C extensions
 *.so
 
@@ -68,6 +63,12 @@ docs/_build/
 
 # PyBuilder
 target/
+__pycache__/
+*.py[cod]
+*~
+*.swp
+*.swn
+*.swo
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -102,3 +103,8 @@ venv.bak/
 
 # mypy
 .mypy_cache/
+
+build
+*.so
+docs/_build
+
